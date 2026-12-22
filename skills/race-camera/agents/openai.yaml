@@ -1,0 +1,4 @@
+interface:
+  display_name: "赛车短片 · 速度与运镜"
+  short_description: "设计航拍俯冲、贴地跟拍和连续超车，分开调整车速与相机相对运动"
+  default_prompt: "用 $race-camera 提高车速，保持车载相对运镜，核对弯心与超越时机。"

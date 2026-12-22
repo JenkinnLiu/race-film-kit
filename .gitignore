@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+Thumbs.db
+*.blend*
+*.mp4
+*.wav
+*.zip
+*.glb
+*.exr
+*.mov
+*.fbx

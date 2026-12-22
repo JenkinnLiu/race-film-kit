@@ -1,0 +1,4 @@
+interface:
+  display_name: "赛车短片 · 渲染与续跑"
+  short_description: "为赛车 CG 做 Cycles 采样对照、分段续渲和帧级质量检查"
+  default_prompt: "用 $race-render 为这个赛车短片测算渲染成本，核查缺帧并安排续跑。"

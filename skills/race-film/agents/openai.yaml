@@ -1,0 +1,4 @@
+interface:
+  display_name: "赛车短片 · 总控与素材"
+  short_description: "启动一部赛车 CG 回顾，按素材和制作阶段分配任务，记录交接与验收"
+  default_prompt: "用 $race-film 开一个 2026 阿布扎比项目，先盘点素材并给出试片计划。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "赛车短片 · 合成与声音"
+  short_description: "按解说剪辑赛车短片，设计真实声浪、火花和字幕，检查成片交付"
+  default_prompt: "用 $race-finish 检查赛事解说同步、引擎声、火花合成与双语交付。"

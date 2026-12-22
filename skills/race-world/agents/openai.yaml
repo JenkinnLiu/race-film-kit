@@ -1,0 +1,4 @@
+interface:
+  display_name: "赛车短片 · 赛道与赛车建模"
+  short_description: "用卫星图、实拍和当季模型校准可编辑的赛道、车辆涂装与夜景"
+  default_prompt: "用 $race-world 对照本站资料检查两辆赛车、赛道比例和泛光灯下的材质。"
